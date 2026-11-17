@@ -34,10 +34,8 @@ SELECT
 FROM snake_case_df
 """).df()
 
-#adding the other items column
-full_words["other_items"] = full_words["item_total"] - full_words["hp_up"] - full_words
-["dmg_up"] - full_words["tears_up"] - full_words["speed_up"] - full_words["range_up"] - full_words
-["shot_speed_up"] - full_words["luck_up"]
+#adding the other items column, can't split the line, won't run
+full_words["other_items"] = full_words["item_total"] - full_words["hp_up"] - full_words["dmg_up"] - full_words["tears_up"] - full_words["speed_up"] - full_words["range_up"] - full_words["shot_speed_up"] - full_words["luck_up"]
 
 #time intervals
 full_words["time_td"] = pd.to_timedelta(full_words["time"])
